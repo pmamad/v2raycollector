@@ -981,6 +981,7 @@ trojan://mitivpn@45.130.125.76:443?path=/?ed&security=tls&alpn=http/1.1&insecure
 trojan://mitivpn@45.130.125.76:443?path=/?ed=2048&security=tls&alpn=http/1.1&insecure=1&fp=chrome&type=ws&allowInsecure=1&sni=www.app-cloud.ir#%40vpn_mall | 🇸🇨 SC | 45.130.125.76
 trojan://mitivpn@45.130.125.76:443?type=ws&security=tls&path=/?ed=2048&sni=www.app-cloud.ir&alpn=http/1.1&fp=chrome&allowInsecure=1#%40vpn_mall | 🇸🇨 SC | 45.130.125.76
 trojan://mitivpn@45.130.125.76:443?type=ws&security=tls&path=/?ed=2048&sni=www.app-cloud.ir&alpn=http/1.1&fp=chrome&allowInsecure=1#🇸🇨 SC | 45.130.125.76
+trojan://mitivpn@www.deepseek.lifestyle:443?path=/45763/mitivpn&security=tls&alpn=h3,h2,http/1.1&insecure=0&host=www.deepseek.lifestyle&fp=chrome&type=ws&allowInsecure=0&sni=www.deepseek.lifestyle#%40vpn_mall | 🇨🇦 CA | 188.114.96.0
 trojan://mitivpn@www.deepseek.lifestyle:443?path=/45763/mitivpn&security=tls&alpn=h3,h2,http/1.1&insecure=0&host=www.deepseek.lifestyle&fp=chrome&type=ws&allowInsecure=0&sni=www.deepseek.lifestyle#%40vpn_mall | 🇬🇧 GB | 2a06:98c1:3120::
 trojan://nsKBtW4V7LPHG5.iSySU8_pNM88Gkxz7eE@64.176.74.241:443#%40vpn_mall | 🇵🇱 PL | 64.176.74.241
 trojan://oUAfbL8z87q-mhgjZ6g7mWQobf9=b7ut_F@130.94.92.144:443?sni=www.node-finder.click&peer=www.node-finder.click&security=tls#%40vpn_mall | 🇨🇳 CN | 130.94.92.144
